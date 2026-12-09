@@ -1,0 +1,31 @@
+{
+  "name": "DAR Photo Stamp",
+  "short_name": "DAR Stamp",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef4f4",
+  "theme_color": "#133c40",
+  "description": "Stamp field photos with editable date, GPS, address, DAR logo and QR code.",
+  "id": "./",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
